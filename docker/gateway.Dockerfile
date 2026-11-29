@@ -1,5 +1,5 @@
 # Pinned upstream release; Dependabot proposes updates, CI smoke-tests them.
-FROM nousresearch/hermes-agent:v0.23.0@sha256:adb7890916de63245523492be8f68f9d2095fecbec4e2a6dab7960381f0fc002
+FROM nousresearch/hermes-agent:v0.23.4@sha256:ef0650d523ee1b5ab32c779acabc446d9936869a9932591553688a62bcf0c42f
 
 LABEL org.opencontainers.image.source="https://github.com/varunlakshmaiah/hermes-sandbox" \
       org.opencontainers.image.description="Hermes Agent gateway that executes commands in an SSH sandbox"
