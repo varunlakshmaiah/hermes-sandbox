@@ -1,5 +1,5 @@
 # Matches the upstream Hermes runtime (Debian trixie, Python 3.13) so skills behave the same.
-FROM python:3.13-slim-trixie@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+FROM python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 LABEL org.opencontainers.image.source="https://github.com/varunlakshmaiah/hermes-sandbox" \
       org.opencontainers.image.description="Isolated SSH execution sandbox for Hermes Agent"
