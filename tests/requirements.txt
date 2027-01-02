@@ -1,4 +1,4 @@
 PyYAML>=6.0.5,<7
 python-dotenv>=1.2.4,<2
-ruff==0.17.7
+ruff==0.17.8
 shellcheck-py==0.12.0.1
